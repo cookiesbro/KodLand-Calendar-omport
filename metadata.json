@@ -1,0 +1,5 @@
+{
+  "name": "Schedule Extractor to Calendar",
+  "description": "Upload a screenshot of your schedule, and this app will analyze it to generate an .ics calendar file that you can import into your favorite calendar application.",
+  "requestFramePermissions": []
+}
